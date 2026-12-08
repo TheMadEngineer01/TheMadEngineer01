@@ -75,6 +75,34 @@ Its planned capabilities include searchable inventory management, character and 
 
 *Wield authority. Rewrite destiny. Defy fate.*
 
+## Independent Infrastructure Engineering
+
+### Mimisbrunnr — Personal Knowledge and Engineering Infrastructure
+
+Mimisbrunnr is a privately operated, Synology-based infrastructure platform supporting software development, digital preservation, data management, containerized services, engineering automation, and artificial intelligence integration.
+
+The platform demonstrates the practical application of systems administration, infrastructure engineering, cybersecurity, and software integration within a controlled operational environment.
+
+**Engineering capabilities include:**
+
+- Network-attached storage administration and optimization
+- Linux-based infrastructure administration
+- Docker and containerized application deployment
+- Model Context Protocol (MCP) server integration
+- Controlled, read-only AI access to authorized data sources
+- Network segmentation and access control
+- Private certificate authority and TLS certificate management
+- Automated system health and runtime verification
+- Software Bill of Materials (SBOM) generation
+- Controlled software upgrades and rollback procedures
+- Cryptographic file integrity verification using SHA-256
+- Digital archival and preservation
+- Infrastructure monitoring and storage health management
+
+Mimisbrunnr serves as both an operational infrastructure platform and an environment for experimentation, integration, automation, and continuous engineering improvement.
+
+Detailed infrastructure configurations and security architecture are intentionally withheld from public disclosure.
+
 ## Engineering Methodology
 
 My independent software projects are governed by structured engineering practices, including my evolving JECS-4H and CECS-4H methodologies.
