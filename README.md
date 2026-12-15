@@ -1,4 +1,4 @@
-# Michael Champion | The Mad Engineer
+# The Mad Engineer
 
 **Software Engineer | Systems Engineer | Systems Administrator**
 
